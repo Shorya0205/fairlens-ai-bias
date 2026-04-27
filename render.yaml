@@ -2,7 +2,7 @@ services:
   # ── Backend: FastAPI Web Service ──
   - type: web
     name: fairlens-api
-    env: python
+    runtime: python
     rootDir: backend
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
@@ -13,15 +13,15 @@ services:
       - key: GEMINI_API_KEY
         sync: false # Requires manual setup in Render Dashboard
       - key: FIREBASE_PROJECT_ID
-        value: 312746171427
+        value: "312746171427"
 
   # ── Frontend: React Static Site ──
   - type: web
     name: fairlens-frontend
-    env: static
+    runtime: static
     rootDir: frontend
     buildCommand: npm install && npm run build
-    publishPath: dist
+    staticPublishPath: dist
     plan: free
     envVars:
       - key: VITE_API_URL
