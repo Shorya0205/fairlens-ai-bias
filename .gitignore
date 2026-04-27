@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.pkl
+*.onnx
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+.npm
+
+# Firebase
+.firebase/
+firebase-credentials.json
+.firebaserc
+
+# Secrets & keys
+*.json.key
+service-account*.json
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker
+*.log
